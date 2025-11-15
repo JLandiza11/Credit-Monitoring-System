@@ -1,0 +1,393 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C4D848FA-973E-487E-9E7D-79CB18B96C43}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>RVM_CMS</RootNamespace>
+    <AssemblyName>RVM_CMS</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AForge.Video">
+      <HintPath>C:\Users\jadeh\Downloads\ZXing.Net-0.16.11.0\AForge.Video_x86\AForge.Video.dll</HintPath>
+    </Reference>
+    <Reference Include="AForge.Video.DirectShow">
+      <HintPath>C:\Users\jadeh\Downloads\ZXing.Net-0.16.11.0\AForge.Video.DirectShow_x86\AForge.Video.DirectShow.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.SqlServerCe, Version=4.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\System.Data.SqlServerCe\4.0.0.0__89845dcd8080cc91\System.Data.SqlServerCe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="zxing">
+      <HintPath>C:\Users\jadeh\Downloads\ZXing.Net-0.16.11.0\zxing_x86\zxing.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\CartStorage.cs" />
+    <Compile Include="Classes\CommonInstruction.cs" />
+    <Compile Include="Classes\CryptoHelpers.cs" />
+    <Compile Include="Classes\DBconn.cs" />
+    <Compile Include="Classes\Entities.cs" />
+    <Compile Include="cr_SumReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cr_SumReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="SubProcess\frm_Logs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubProcess\frm_Logs.Designer.cs">
+      <DependentUpon>frm_Logs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_ReportViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_ReportViewer.Designer.cs">
+      <DependentUpon>frm_ReportViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cr_Receipt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cr_Receipt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="cr_Report.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cr_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IFormNavigation.cs" />
+    <Compile Include="MainProcess\frm_LandPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainProcess\frm_LandPage.Designer.cs">
+      <DependentUpon>frm_LandPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainProcess\frm_UserLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainProcess\frm_UserLogin.Designer.cs">
+      <DependentUpon>frm_UserLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainProcess\frm_PersonnelLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainProcess\frm_PersonnelLogin.Designer.cs">
+      <DependentUpon>frm_PersonnelLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubProcess\frm_Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubProcess\frm_Dashboard.Designer.cs">
+      <DependentUpon>frm_Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubProcess\frm_ViewLogs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubProcess\frm_ViewLogs.Designer.cs">
+      <DependentUpon>frm_ViewLogs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Taxonomy\frm_Department.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Taxonomy\frm_Department.Designer.cs">
+      <DependentUpon>frm_Department.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainProcess\frm_MainPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainProcess\frm_MainPage.Designer.cs">
+      <DependentUpon>frm_MainPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Profiling\frm_PersonnelList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profiling\frm_PersonnelList.Designer.cs">
+      <DependentUpon>frm_PersonnelList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Taxonomy\frm_Role.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Taxonomy\frm_Role.Designer.cs">
+      <DependentUpon>frm_Role.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Profiling\frm_User.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profiling\frm_User.Designer.cs">
+      <DependentUpon>frm_User.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainProcess\frm_Canteen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainProcess\frm_Canteen.Designer.cs">
+      <DependentUpon>frm_Canteen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubProcess\frm_Cart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubProcess\frm_Cart.Designer.cs">
+      <DependentUpon>frm_Cart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Taxonomy\frm_Category.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Taxonomy\frm_Category.Designer.cs">
+      <DependentUpon>frm_Category.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Profiling\frm_Personnel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profiling\frm_Personnel.Designer.cs">
+      <DependentUpon>frm_Personnel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubProcess\frm_Product.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubProcess\frm_Product.Designer.cs">
+      <DependentUpon>frm_Product.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubProcess\frm_Inventory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubProcess\frm_Inventory.Designer.cs">
+      <DependentUpon>frm_Inventory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainProcess\frm_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainProcess\frm_Report.Designer.cs">
+      <DependentUpon>frm_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SubProcess\frm_UserList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubProcess\frm_UserList.Designer.cs">
+      <DependentUpon>frm_UserList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Others\uc_ProductItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Others\uc_ProductItem.Designer.cs">
+      <DependentUpon>uc_ProductItem.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="cr_SumReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>cr_SumReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubProcess\frm_Logs.resx">
+      <DependentUpon>frm_Logs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_ReportViewer.resx">
+      <DependentUpon>frm_ReportViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cr_Receipt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>cr_Receipt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cr_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>cr_Report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainProcess\frm_LandPage.resx">
+      <DependentUpon>frm_LandPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainProcess\frm_UserLogin.resx">
+      <DependentUpon>frm_UserLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainProcess\frm_PersonnelLogin.resx">
+      <DependentUpon>frm_PersonnelLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubProcess\frm_Dashboard.resx">
+      <DependentUpon>frm_Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubProcess\frm_ViewLogs.resx">
+      <DependentUpon>frm_ViewLogs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Taxonomy\frm_Department.resx">
+      <DependentUpon>frm_Department.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainProcess\frm_MainPage.resx">
+      <DependentUpon>frm_MainPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profiling\frm_PersonnelList.resx">
+      <DependentUpon>frm_PersonnelList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Taxonomy\frm_Role.resx">
+      <DependentUpon>frm_Role.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profiling\frm_User.resx">
+      <DependentUpon>frm_User.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainProcess\frm_Canteen.resx">
+      <DependentUpon>frm_Canteen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubProcess\frm_Cart.resx">
+      <DependentUpon>frm_Cart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Taxonomy\frm_Category.resx">
+      <DependentUpon>frm_Category.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubProcess\frm_Inventory.resx">
+      <DependentUpon>frm_Inventory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profiling\frm_Personnel.resx">
+      <DependentUpon>frm_Personnel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubProcess\frm_Product.resx">
+      <DependentUpon>frm_Product.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainProcess\frm_Report.resx">
+      <DependentUpon>frm_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubProcess\frm_UserList.resx">
+      <DependentUpon>frm_UserList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Others\uc_ProductItem.resx">
+      <DependentUpon>uc_ProductItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Others\CMS_DB.sdf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\Products\icons8-print-50png.png" />
+    <None Include="Resources\Products\icons8-print-100.png" />
+    <None Include="Resources\Products\icons8-statistics-50.png" />
+    <None Include="Resources\Products\Icons8\icons8-close-50.png" />
+    <None Include="Resources\Products\Icons8\icons8-report-50.png" />
+    <None Include="Resources\Products\Icons8\icons8-inventory-50.png" />
+    <None Include="Resources\Products\Icons8\icons8-people-50.png" />
+    <None Include="Resources\Products\Icons8\icons8-add-user-group-woman-man-50.png" />
+    <None Include="Resources\Products\Icons8\icons8-profile-50.png" />
+    <None Include="Resources\Products\icons8-cart-30.png" />
+    <None Include="Resources\Products\icons8-home-30.png" />
+    <None Include="Resources\Products\icons8-food-tray-50.png" />
+    <None Include="Resources\Products\icons8-cart-64.png" />
+    <None Include="Resources\e-tagging system.gif" />
+    <None Include="Resources\Products\icons8-unlock-24.png" />
+    <None Include="Resources\Products\icons8-lock-24.png" />
+    <None Include="Resources\Products\username.png" />
+    <None Include="Resources\Products\Login Logo copy.png" />
+    <None Include="Resources\No_Image.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\Products\No_Image.jpg" />
+    <None Include="Resources\dashboard.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Resources\Generated_ID\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
