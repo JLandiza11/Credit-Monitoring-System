@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph GraphDirection="LeftToRight" xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="Canteen_Transcation_tb" Category="Table" Bounds="-173.419927806547,315.264046740713,250.000001907349,198.840413525391" Group="Expanded" Label="Canteen_Transcation_tb" UseManualLocation="True" />
+    <Node Id="Canteen_Transcation_tb_i_ID" Category="Field Optional" Bounds="6.58007586764887,356.224143922959,50,25.96" Description="int" Label="i_ID">
+      <Category Ref="Category4" />
+    </Node>
+    <Node Id="Canteen_Transcation_tb_p_ID" Category="Field Optional" Bounds="-73.4199279470484,356.224143922959,50,25.96" Description="int" Label="p_ID">
+      <Category Ref="Category4" />
+    </Node>
+    <Node Id="Canteen_Transcation_tb_t_Amount" Category="Field Optional" Bounds="-73.4199254674952,412.184242189561,71.8,25.9600000000001" Description="money" Label="t_Amount" />
+    <Node Id="Canteen_Transcation_tb_t_Created_at" Category="Field Optional" Bounds="-153.419929066026,468.144355714952,85.5966666666667,25.96" Description="datetime" Label="t_Created_at" />
+    <Node Id="Canteen_Transcation_tb_t_ID" Category="Field Primary" Bounds="-153.41992770863,356.224143922959,50,25.96" Description="int" Label="t_ID" />
+    <Node Id="Canteen_Transcation_tb_t_Qty" Category="Field Optional" Bounds="-153.419925086025,412.184242189561,50,25.9600000000001" Description="int" Label="t_Qty" />
+    <Node Id="Classification_tb" Category="Table" Bounds="-227.991540376773,-187.478251554325,124.743333333333,142.8803" Group="Expanded" Label="Classification_tb" UseManualLocation="True" />
+    <Node Id="Classification_tb_c_ID" Category="Field Primary" Bounds="-196.691544242333,-146.519273634246,50,25.96" Description="int" Label="c_ID" />
+    <Node Id="Classification_tb_c_Name" Category="Field Optional" Bounds="-196.729873710106,-90.5591944411308,62.22,25.96" Description="nvarchar(100)" Label="c_Name" />
+    <Node Id="Database" Category="Database" Bounds="-306.895320748745,-301.837179224597,969.279162744375,872.844219726563" Group="Expanded" Label="CMS_DB.sdf" UseManualLocation="True" />
+    <Node Id="Department_tb" Category="Table" Bounds="512.155402956072,201.535832607041,119.66,142.8803" Group="Expanded" Label="Department_tb" UseManualLocation="True" />
+    <Node Id="Department_tb_d_ID" Category="Field Primary" Bounds="540.110197858362,242.495933473741,50.00891648,25.9600000000001" Description="nvarchar(100)" Label="d_ID" />
+    <Node Id="Department_tb_d_Name" Category="Field Optional" Bounds="540.110199339247,298.456031740342,63.7504906666667,25.96" Description="nvarchar(100)" Label="d_Name" />
+    <Node Id="Final_Report_tb" Category="Table" Bounds="33.1359573937795,49.3714736978657,232.623335062663,142.880302081299" Group="Expanded" Label="Final_Report_tb" UseManualLocation="True" />
+    <Node Id="Final_Report_tb_f_Amount" Category="Field Optional" Bounds="53.1359564027132,146.29043719495,71.49,25.96" Description="money" Label="f_Amount" />
+    <Node Id="Final_Report_tb_f_Exported_at" Category="Field Optional" Bounds="154.625954317345,146.29043719495,91.1333333333333,25.96" Description="datetime" Label="f_Exported_at" />
+    <Node Id="Final_Report_tb_f_ID" Category="Field Primary" Bounds="53.1441743287386,90.3303351136511,50,25.96" Description="int" Label="f_ID" />
+    <Node Id="Final_Report_tb_t_ID" Category="Field Optional" Bounds="133.144204846317,90.3303351136511,50,25.96" Description="nvarchar(200)" Label="t_ID">
+      <Category Ref="Category4" />
+    </Node>
+    <Node Id="Item_Display_tb" Category="Table" Bounds="-286.895326315255,78.0274992859022,267.411869176229,207.235450048852" Group="Expanded" Label="Item_Display_tb" UseManualLocation="True" />
+    <Node Id="Item_Display_tb_c_ID" Category="Field Optional" Bounds="-185.786787383084,118.987693727647,50,25.96" Description="int" Label="c_ID" />
+    <Node Id="Item_Display_tb_i_Desc" Category="Field Optional" Bounds="-266.89532325141,183.342704713975,53.2133333333333,25.96" Description="nvarchar(200)" Label="i_Desc" />
+    <Node Id="Item_Display_tb_i_ID" Category="Field Primary" Bounds="-265.786787383084,127.382606447373,50,25.96" Description="int" Label="i_ID" UseManualLocation="True" />
+    <Node Id="Item_Display_tb_i_IMG" Category="Field" Bounds="-105.78678730679,118.987663210069,50.09,25.96" Description="nvarchar(100)" Label="i_IMG" />
+    <Node Id="Item_Display_tb_i_Name" Category="Field Optional" Bounds="-99.0667906128606,174.94776147667,59.5833333333333,25.96" Description="nvarchar(100)" Label="i_Name" />
+    <Node Id="Item_Display_tb_i_Price" Category="Field Optional" Bounds="-183.681991215074,174.947791994249,53.5066666666667,25.96" Description="money" Label="i_Price" />
+    <Node Id="Item_Display_tb_i_Purchased_at" Category="Field Optional" Bounds="-175.325328032498,230.907875002061,97.6,25.9600000000001" Description="datetime" Label="i_Purchased_at" />
+    <Node Id="Item_Display_tb_i_Stocks" Category="Field Optional" Bounds="-266.895323302273,239.302848756944,61.57,25.9600000000001" Description="int" Label="i_Stocks" />
+    <Node Id="Personnel_tb" Category="Table" Bounds="140.890257827159,296.206395693683,317.163372192383,254.80052878418" Group="Expanded" Label="Personnel_tb" UseManualLocation="True" />
+    <Node Id="Personnel_tb_d_ID" Category="Field Foreign" Bounds="240.890262210344,337.166496127033,50,25.96" Description="nvarchar(100)" Label="d_ID" />
+    <Node Id="Personnel_tb_p_Contact" Category="Field Optional" Bounds="260.480265669002,393.126670687579,73.0666666666667,25.96" Description="nvarchar(13)" Label="p_Contact" />
+    <Node Id="Personnel_tb_p_Created_at" Category="Field Optional" Bounds="270.203591271216,449.086677401447,88.5833333333334,25.96" Description="datetime" Label="p_Created_at" />
+    <Node Id="Personnel_tb_p_FName" Category="Field Optional" Bounds="160.890260379289,393.126609652423,69.59,25.96" Description="nvarchar(100)" Label="p_FName" />
+    <Node Id="Personnel_tb_p_GenerativeID" Category="Field Optional" Bounds="160.890269127661,505.046836703205,100.493333333333,25.96" Description="nvarchar(400)" Label="p_GenerativeID" />
+    <Node Id="Personnel_tb_p_ID" Category="Field Primary" Bounds="160.890262210344,337.166557162189,50,25.96" Description="int" Label="p_ID" />
+    <Node Id="Personnel_tb_p_LName" Category="Field Optional" Bounds="320.89026465175,337.166557162189,69.38,25.96" Description="nvarchar(100)" Label="p_LName" />
+    <Node Id="Personnel_tb_p_MName" Category="Field Optional" Bounds="363.546993574276,393.126670687579,74.5066666666667,25.96" Description="nvarchar(100)" Label="p_MName" />
+    <Node Id="Personnel_tb_p_SchoolID" Category="Field Optional" Bounds="160.890257530982,449.086738436603,79.3133333333333,25.96" Description="nvarchar(100)" Label="p_SchoolID" />
+    <Node Id="Role_tb" Category="Table" Bounds="62.5797439889868,-260.889027819834,100.850003051758,142.8803" Group="Expanded" Label="Role_tb" UseManualLocation="True" />
+    <Node Id="Role_tb_r_ID" Category="Field Primary" Bounds="82.5797439889868,-219.916961728896,50,25.96" Description="int" Label="r_ID" />
+    <Node Id="Role_tb_r_Name" Category="Field Optional" Bounds="82.5797470407446,-163.956951200332,60.85,25.96" Description="nvarchar(100)" Label="r_Name" />
+    <Node Id="User_tb" Category="Table" Bounds="325.88650688775,-148.204667930068,316.497307332357,254.914897570801" Group="Expanded" Label="User_tb" UseManualLocation="True" />
+    <Node Id="User_tb_r_ID" Category="Field Optional" Bounds="345.886506684299,-107.244567930068,50,25.96" Description="int" Label="r_ID" />
+    <Node Id="User_tb_u_Contact" Category="Field Optional" Bounds="445.337134939507,-51.2487288111104,72.8033333333334,25.96" Description="nvarchar(100)" Label="u_Contact" />
+    <Node Id="User_tb_u_Created_at" Category="Field Optional" Bounds="345.886524863922,60.7501296407329,88.3027285333333,25.96" Description="datetime" Label="u_Created_at" />
+    <Node Id="User_tb_u_FName" Category="Field Optional" Bounds="345.925871104872,-51.2487288111104,69.3266666666668,25.96" Description="nvarchar(100)" Label="u_FName" />
+    <Node Id="User_tb_u_ID" Category="Field Primary" Bounds="425.886506684299,-107.244567930068,49.9999999999999,25.96" Description="int" Label="u_ID" />
+    <Node Id="User_tb_u_LName" Category="Field Optional" Bounds="505.886492442763,-107.208828031386,69.1166666666667,25.96" Description="nvarchar(100)" Label="u_LName" />
+    <Node Id="User_tb_u_MName" Category="Field Optional" Bounds="548.140480886773,-51.240559636916,74.2433333333333,25.96" Description="nvarchar(100)" Label="u_MName" />
+    <Node Id="User_tb_u_Password" Category="Field Optional" Bounds="345.91509603163,4.71137613121138,81.2880666666667,25.96" Description="nvarchar(200)" Label="u_Password" />
+    <Node Id="User_tb_u_Username" Category="Field Optional" Bounds="457.203179454482,4.71953958335982,85.0666666666666,25.96" Description="nvarchar(100)" Label="u_Username" />
+  </Nodes>
+  <Links>
+    <Link Source="Canteen_Transcation_tb" Target="Canteen_Transcation_tb_i_ID" Category="Contains" />
+    <Link Source="Canteen_Transcation_tb" Target="Canteen_Transcation_tb_p_ID" Category="Contains" />
+    <Link Source="Canteen_Transcation_tb" Target="Canteen_Transcation_tb_t_Amount" Category="Contains" />
+    <Link Source="Canteen_Transcation_tb" Target="Canteen_Transcation_tb_t_Created_at" Category="Contains" />
+    <Link Source="Canteen_Transcation_tb" Target="Canteen_Transcation_tb_t_ID" Category="Contains" />
+    <Link Source="Canteen_Transcation_tb" Target="Canteen_Transcation_tb_t_Qty" Category="Contains" />
+    <Link Source="Canteen_Transcation_tb_t_ID" Target="Final_Report_tb_t_ID" Bounds="-114.430872604167,122.411903725974,251.988577324402,233.812243035094" />
+    <Link Source="Classification_tb" Target="Classification_tb_c_ID" Category="Contains" />
+    <Link Source="Classification_tb" Target="Classification_tb_c_Name" Category="Contains" />
+    <Link Source="Classification_tb_c_ID" Target="Item_Display_tb_c_ID" Bounds="-171.158436252492,-120.559284619141,9.46920837563414,230.554559243223" />
+    <Link Source="Database" Target="Canteen_Transcation_tb" Category="Contains" />
+    <Link Source="Database" Target="Classification_tb" Category="Contains" />
+    <Link Source="Database" Target="Department_tb" Category="Contains" />
+    <Link Source="Database" Target="Final_Report_tb" Category="Contains" />
+    <Link Source="Database" Target="Item_Display_tb" Category="Contains" />
+    <Link Source="Database" Target="Personnel_tb" Category="Contains" />
+    <Link Source="Database" Target="Role_tb" Category="Contains" />
+    <Link Source="Database" Target="User_tb" Category="Contains" />
+    <Link Source="Department_tb" Target="Department_tb_d_ID" Category="Contains" />
+    <Link Source="Department_tb" Target="Department_tb_d_Name" Category="Contains" />
+    <Link Source="Final_Report_tb" Target="Final_Report_tb_f_Amount" Category="Contains" />
+    <Link Source="Final_Report_tb" Target="Final_Report_tb_f_Exported_at" Category="Contains" />
+    <Link Source="Final_Report_tb" Target="Final_Report_tb_f_ID" Category="Contains" />
+    <Link Source="Final_Report_tb" Target="Final_Report_tb_t_ID" Category="Contains" />
+    <Link Source="Item_Display_tb" Target="Item_Display_tb_c_ID" Category="Contains" />
+    <Link Source="Item_Display_tb" Target="Item_Display_tb_i_Desc" Category="Contains" />
+    <Link Source="Item_Display_tb" Target="Item_Display_tb_i_ID" Category="Contains" />
+    <Link Source="Item_Display_tb" Target="Item_Display_tb_i_IMG" Category="Contains" />
+    <Link Source="Item_Display_tb" Target="Item_Display_tb_i_Name" Category="Contains" />
+    <Link Source="Item_Display_tb" Target="Item_Display_tb_i_Price" Category="Contains" />
+    <Link Source="Item_Display_tb" Target="Item_Display_tb_i_Purchased_at" Category="Contains" />
+    <Link Source="Item_Display_tb" Target="Item_Display_tb_i_Stocks" Category="Contains" />
+    <Link Source="Item_Display_tb_i_ID" Target="Canteen_Transcation_tb_i_ID" Bounds="-225.337997975572,153.342605470785,234.578618716492,197.092023916434" />
+    <Link Source="Personnel_tb" Target="Personnel_tb_d_ID" Category="Contains" />
+    <Link Source="Personnel_tb" Target="Personnel_tb_p_Contact" Category="Contains" />
+    <Link Source="Personnel_tb" Target="Personnel_tb_p_Created_at" Category="Contains" />
+    <Link Source="Personnel_tb" Target="Personnel_tb_p_FName" Category="Contains" />
+    <Link Source="Personnel_tb" Target="Personnel_tb_p_GenerativeID" Category="Contains" />
+    <Link Source="Personnel_tb" Target="Personnel_tb_p_ID" Category="Contains" />
+    <Link Source="Personnel_tb" Target="Personnel_tb_p_LName" Category="Contains" />
+    <Link Source="Personnel_tb" Target="Personnel_tb_p_MName" Category="Contains" />
+    <Link Source="Personnel_tb" Target="Personnel_tb_p_SchoolID" Category="Contains" />
+    <Link Source="Personnel_tb_d_ID" Target="Department_tb_d_ID" Category="Foreign Key" Bounds="314.992034912109,264.850747303213,216.447907556553,60.2575681859243" Label="d_ID" />
+    <Link Source="Personnel_tb_p_ID" Target="Canteen_Transcation_tb_p_ID" Bounds="-14.4495477133531,352.179905144442,175.339806502416,14.2612610653008" />
+    <Link Source="Role_tb" Target="Role_tb_r_ID" Category="Contains" />
+    <Link Source="Role_tb" Target="Role_tb_r_Name" Category="Contains" />
+    <Link Source="Role_tb_r_ID" Target="User_tb_r_ID" Bounds="132.500719109379,-196.272953542778,205.190529081386,87.8037020682062" />
+    <Link Source="User_tb" Target="User_tb_r_ID" Category="Contains" />
+    <Link Source="User_tb" Target="User_tb_u_Contact" Category="Contains" />
+    <Link Source="User_tb" Target="User_tb_u_Created_at" Category="Contains" />
+    <Link Source="User_tb" Target="User_tb_u_FName" Category="Contains" />
+    <Link Source="User_tb" Target="User_tb_u_ID" Category="Contains" />
+    <Link Source="User_tb" Target="User_tb_u_LName" Category="Contains" />
+    <Link Source="User_tb" Target="User_tb_u_MName" Category="Contains" />
+    <Link Source="User_tb" Target="User_tb_u_Password" Category="Contains" />
+    <Link Source="User_tb" Target="User_tb_u_Username" Category="Contains" />
+  </Links>
+  <Categories>
+    <Category Id="Category4" Label="Category 4" Background="#FF7F92FF" IsTag="True" />
+    <Category Id="Contains" Label="Contains" Description="Whether the source of the link contains the target object" CanBeDataDriven="False" CanLinkedNodesBeDataDriven="True" IncomingActionLabel="Contained By" IsContainment="True" OutgoingActionLabel="Contains" />
+    <Category Id="Database" />
+    <Category Id="Field" />
+    <Category Id="Field Foreign" />
+    <Category Id="Field Optional" />
+    <Category Id="Field Primary" />
+    <Category Id="Foreign Key" />
+    <Category Id="Table" />
+  </Categories>
+  <Properties>
+    <Property Id="Background" Label="Background" Description="The background color" DataType="System.Windows.Media.Brush" />
+    <Property Id="Bounds" DataType="System.Windows.Rect" />
+    <Property Id="CanBeDataDriven" Label="CanBeDataDriven" Description="CanBeDataDriven" DataType="System.Boolean" />
+    <Property Id="CanLinkedNodesBeDataDriven" Label="CanLinkedNodesBeDataDriven" Description="CanLinkedNodesBeDataDriven" DataType="System.Boolean" />
+    <Property Id="Description" Label="Description" Description="Description" DataType="System.String" />
+    <Property Id="Expression" DataType="System.String" />
+    <Property Id="GraphDirection" DataType="Microsoft.VisualStudio.Diagrams.Layout.LayoutOrientation" />
+    <Property Id="Group" Label="Group" Description="Display the node as a group" DataType="Microsoft.VisualStudio.GraphModel.GraphGroupStyle" />
+    <Property Id="GroupLabel" DataType="System.String" />
+    <Property Id="IncomingActionLabel" Label="IncomingActionLabel" Description="IncomingActionLabel" DataType="System.String" />
+    <Property Id="IsContainment" DataType="System.Boolean" />
+    <Property Id="IsEnabled" DataType="System.Boolean" />
+    <Property Id="IsTag" DataType="System.Boolean" />
+    <Property Id="Label" Label="Label" Description="Displayable label of an Annotatable object" DataType="System.String" />
+    <Property Id="OutgoingActionLabel" Label="OutgoingActionLabel" Description="OutgoingActionLabel" DataType="System.String" />
+    <Property Id="TargetType" DataType="System.Type" />
+    <Property Id="UseManualLocation" DataType="System.Boolean" />
+    <Property Id="Value" DataType="System.String" />
+    <Property Id="ValueLabel" DataType="System.String" />
+  </Properties>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="Category 4" ValueLabel="Has category">
+      <Condition Expression="HasCategory('Category4')" />
+      <Setter Property="Background" Value="#FF7F92FF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Table" ValueLabel="True">
+      <Condition Expression="HasCategory('Table')" />
+      <Setter Property="Background" Value="#FFC0C0C0" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Schema" ValueLabel="True">
+      <Condition Expression="HasCategory('Schema')" />
+      <Setter Property="Background" Value="#FF7F9169" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Field Primary" ValueLabel="True">
+      <Condition Expression="HasCategory('Field Primary')" />
+      <Setter Property="Background" Value="#FF008000" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Field Optional" ValueLabel="True">
+      <Condition Expression="HasCategory('Field Optional')" />
+      <Setter Property="Background" Value="#FF808040" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Field Foreign" ValueLabel="True">
+      <Condition Expression="HasCategory('Field Foreign')" />
+      <Setter Property="Background" Value="#FF8080FF" />
+      <Setter Property="Stroke" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Field" ValueLabel="True">
+      <Condition Expression="HasCategory('Field')" />
+      <Setter Property="Background" Value="#FFC0A000" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="Database" ValueLabel="True">
+      <Condition Expression="HasCategory('Database')" />
+      <Setter Property="Background" Value="#FFFFFFFF" />
+    </Style>
+  </Styles>
+</DirectedGraph>
